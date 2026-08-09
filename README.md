@@ -6,7 +6,7 @@
 </p>
 
 
-Hola! mi nombre Guillermo Escobar, estudiante de ingenierái civil industrial y de magister en ciancia de datos, emocionado de empezar este programa académico. Soy de la Araucanía y actualmente resido en Santiago.
+Hola! mi nombre Guillermo Escobar, estudiante de ingeniería civil industrial y de magister en ciancia de datos, emocionado de empezar este programa académico. Soy de la Araucanía y actualmente resido en Santiago.
 
 
 
